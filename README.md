@@ -1,0 +1,1 @@
+Online Clinic Appoinement Management system is a system that allows patients to book medical appointments with doctors, cancel appointments, and view their booking history. Doctors can manage their available time slots, and the admin can manage doctors and view system reports
